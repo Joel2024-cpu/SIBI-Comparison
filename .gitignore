@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.py[cod]
+dataset/
+.env
+
+foto_saya_C.jpg
+uji6.jpg
+uji_2.jpg
+uji_3.jpg
+uji_4.jpg
+uji_5.jpg
+uji_C.jpg
